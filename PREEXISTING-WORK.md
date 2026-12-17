@@ -25,3 +25,7 @@ The public Git commit history, testnet transaction timestamps and `BASELINE-SHA2
 Real-user research, external wallet-extension UX, independent review and product-market fit remain validation work. No people have been contacted or fabricated as users. Production launch and spending are outside this $0 testnet preparation scope.
 
 No real funds spent, committed or exposed. Estimated next-30-day net earnings: $0 because the event is later; subsequent awards are uncertain with $0 planning allowance. Main present downside is unpaid effort/non-selection. The recorded run consumed 0.000068137446228 faucet test ETH, including 0.00000066097984 for one expected rejected transaction.
+
+## Same-day preparation update, December 17
+
+Read-only mined-history recovery, quote-version reconstruction, removed-buyer views, explicit coverage/source metadata and a ninth test group were added after the original baseline tag. These are also pre-existing December work, not event-period changes. The original baseline tag and manifest remain unchanged; later dated commits preserve this extension.

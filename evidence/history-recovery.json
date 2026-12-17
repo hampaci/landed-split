@@ -1,0 +1,165 @@
+{
+  "checkedAt": "2026-12-17T15:45:00.873Z",
+  "chainId": 421614,
+  "contract": "0xDc1E49Bf5BFeC1062591094c925828Bc4BA7Fd47",
+  "fromBlock": 338471739,
+  "toBlock": 338479446,
+  "complete": true,
+  "quotes": [
+    {
+      "version": 1,
+      "payee": "0xB61971BE5348b4018ABE5789B1D933bD78D0A78E",
+      "termsHash": "0x21cf01b6a65172608ccda8f5088be524dc0c933aae4c43446ffd49005d182f24",
+      "buyers": [
+        "0x76C4FE1D16B474AF6Da7d9cE241Cabb967258adF",
+        "0xf326b6bd74563a7F891DD5E11F7d9845669c5d2f",
+        "0x1190a6f448804a11fE5c916A6669127BDfB36d95"
+      ],
+      "shares": [
+        "60000000",
+        "40000000",
+        "20000000"
+      ],
+      "hash": "0xe641f36cc2fc4a57c983d3ddf4ec408d1a0c84c53fcfed5e65132d65bf28f8cb"
+    },
+    {
+      "version": 2,
+      "payee": "0xB61971BE5348b4018ABE5789B1D933bD78D0A78E",
+      "termsHash": "0x292e2227b1398a9684e32187aecc6867d1d6c12a90cc5ae792e959e7485849de",
+      "buyers": [
+        "0x76C4FE1D16B474AF6Da7d9cE241Cabb967258adF",
+        "0xf326b6bd74563a7F891DD5E11F7d9845669c5d2f",
+        "0x1190a6f448804a11fE5c916A6669127BDfB36d95"
+      ],
+      "shares": [
+        "72000000",
+        "48000000",
+        "24000000"
+      ],
+      "hash": "0x20d27cc4b70c42c40e331904976cdd11f18a7d6743f29aeef42e95bfabdf4bb6"
+    }
+  ],
+  "transactions": [
+    {
+      "action": "Claim account refund credit (across agreements)",
+      "hash": "0xc075deea70b587cade048db33ce0e3678dc299b3ee83447fcd8a0241982f857d",
+      "block": 338472120,
+      "gas": "54282",
+      "feeWei": "1085965692000",
+      "account": "0xf326b6bd74563a7F891DD5E11F7d9845669c5d2f"
+    },
+    {
+      "action": "Claim account refund credit (across agreements)",
+      "hash": "0xc23bda2945e117ee2f20b308c4a36c5b87e99f80e723fc73dd475e7d89b52cde",
+      "block": 338472110,
+      "gas": "60252",
+      "feeWei": "1206365544000",
+      "account": "0x76C4FE1D16B474AF6Da7d9cE241Cabb967258adF"
+    },
+    {
+      "action": "Settled",
+      "hash": "0xd0866e709b5f2721b2fbaab9890ea5bdeaf0ebd7f956b469c0f45d6f913c7715",
+      "block": 338472098,
+      "gas": "167896",
+      "feeWei": "3359934752000",
+      "account": null
+    },
+    {
+      "action": "Approved",
+      "hash": "0x19ef002d42708b332b0e701ad205248af467625b8326b00ea443e11bc6534ab6",
+      "block": 338472089,
+      "gas": "39962",
+      "feeWei": "808031640000",
+      "account": null
+    },
+    {
+      "action": "Approved",
+      "hash": "0x9437fa886d0836bb609aeb9d121e62b8353d0dbf15829c1a8a727eb79cfe5f34",
+      "block": 338472080,
+      "gas": "39962",
+      "feeWei": "819380848000",
+      "account": null
+    },
+    {
+      "action": "Approved",
+      "hash": "0xe618ba67d1be446a3823c93c38afffc1e0b5646f3147ec16e5c728de61af872d",
+      "block": 338472070,
+      "gas": "39962",
+      "feeWei": "799240000000",
+      "account": null
+    },
+    {
+      "action": "Funded",
+      "hash": "0x5c0c3dd5309d7f466dfdac19b9d08a31b56ba7d7007a6f8513cecd4b4d099525",
+      "block": 338472061,
+      "gas": "82573",
+      "feeWei": "1652781168000",
+      "account": null
+    },
+    {
+      "action": "QuoteChanged",
+      "hash": "0x20d27cc4b70c42c40e331904976cdd11f18a7d6743f29aeef42e95bfabdf4bb6",
+      "block": 338472040,
+      "gas": "101917",
+      "feeWei": "2038340000000",
+      "account": null
+    },
+    {
+      "action": "Approved",
+      "hash": "0xe590e9405aa8e25bf51a5ade898df1f55a8eb635e3d774a7f4049fe3b3dbf1f1",
+      "block": 338472032,
+      "gas": "39962",
+      "feeWei": "800119164000",
+      "account": null
+    },
+    {
+      "action": "Funded",
+      "hash": "0xfec7343b869c78bd9cbff0ab0d0aec3ceb49b2b6a7cee9ab6d38e37755d2aad0",
+      "block": 338472023,
+      "gas": "121597",
+      "feeWei": "2444829282000",
+      "account": null
+    },
+    {
+      "action": "Approved",
+      "hash": "0x3aa3e65118d79b45f779b969dea8df422159bc04dfa2b6854277e9d0ab846295",
+      "block": 338472004,
+      "gas": "39962",
+      "feeWei": "799799468000",
+      "account": null
+    },
+    {
+      "action": "Funded",
+      "hash": "0xee02d2c64b3453db4491a910e608cde7274a6e54f5ab6ee6646161ac55e1e795",
+      "block": 338471994,
+      "gas": "116797",
+      "feeWei": "2335940000000",
+      "account": null
+    },
+    {
+      "action": "Approved",
+      "hash": "0x57953f5a757d590760edc10906534df5a559fc27cda9ef3938a1267824b17e9c",
+      "block": 338471974,
+      "gas": "39962",
+      "feeWei": "808910804000",
+      "account": null
+    },
+    {
+      "action": "Funded",
+      "hash": "0x7376f5f7bfe87fb08ad8ca118bb621dbc3704f0aa78df7b292e353f278fd5830",
+      "block": 338471966,
+      "gas": "150973",
+      "feeWei": "3058411034000",
+      "account": null
+    },
+    {
+      "action": "QuoteChanged",
+      "hash": "0xe641f36cc2fc4a57c983d3ddf4ec408d1a0c84c53fcfed5e65132d65bf28f8cb",
+      "block": 338471757,
+      "gas": "390118",
+      "feeWei": "7858536992000",
+      "account": null
+    }
+  ],
+  "notice": "Read-only recovery of successful shipment events and relevant account-wide refund claims; reverted transactions excluded"
+}
