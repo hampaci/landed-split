@@ -29,3 +29,5 @@ No real funds spent, committed or exposed. Estimated next-30-day net earnings: $
 ## Same-day preparation update, December 17
 
 Read-only mined-history recovery, quote-version reconstruction, removed-buyer views, explicit coverage/source metadata and a ninth test group were added after the original baseline tag. These are also pre-existing December work, not event-period changes. The original baseline tag and manifest remain unchanged; later dated commits preserve this extension.
+
+Another December17 preparation fix preserves the existing session after a failed/rejected wallet connection and prevents duplicate requests, with a tenth controlled test group. This is also pre-existing work; real extension signing is still pending.

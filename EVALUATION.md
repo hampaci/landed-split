@@ -1,6 +1,6 @@
 # LandedSplit: evaluation guide
 
-Status: December 17, 2026 local prototype; nine passing test groups. Public Arbitrum Sepolia deployment and 23 receipts verified, including a mined expected rejection. Executable app/guided demo published; no recorded video, adoption or hackathon submission claimed. Preparation for a future event; pre-existing code must be disclosed.
+Status: December 17, 2026 local prototype; ten passing test groups. Public Arbitrum Sepolia deployment and 23 receipts verified, including a mined expected rejection. Executable app/guided demo published; no recorded video, adoption or hackathon submission claimed. Preparation for a future event; pre-existing code must be disclosed.
 
 Judging references: [HackQuest online event listing](https://www.hackquest.io/hackathons/Arbitrum-Open-House-Sao-Paulo-Online-Buildathon), [official event site](https://openhouse.arbitrum.io/), [official rules](https://openhouse.arbitrum.io/sao_paulo_version_open_house_buildathon_terms_and_conditions.pdf). The reviewed listing names smart-contract quality, product-market fit, innovation/creativity and real problem solving, with extra consideration for USDG integration; rules also address impact, presentation and novelty. No numeric weights or probability of winning were published in the reviewed material.
 
@@ -30,3 +30,5 @@ Publication: [app](https://hampaci.github.io/landed-split/), [executable demo](h
 Deployed source is [exact-match verified on Sourcify](https://repo.sourcify.dev/421614/0xDc1E49Bf5BFeC1062591094c925828Bc4BA7Fd47), with both creation/runtime matches in [the result](evidence/source-verification.json). The archived standard compiler input and `node verify-source.mjs` independently reproduce the deployment transaction, including constructor data. Source verification is not an audit or product-market-fit evidence.
 
 History recovery was checked against the public deployment and through the browser UI. It restored the 60/40/20 previous shares, the 72/48/24 current shares, and an export with two quote versions and complete snapshot-range metadata. Automated tests cover deployment-receipt validation, shipment filtering, removed buyers, account-wide claims, continuation and refreshing the snapshot. See [the read-only result](evidence/history-recovery.json).
+
+Wallet connection recovery now has a UI regression case for missing extension and rejected permission, preserving the previous read-only session and preventing duplicate prompts. [Actual extension run status](WALLET-EXTENSION-QA.md) remains explicitly pending; no simulated provider result is called a MetaMask/Rabby/Opera-wallet signing test.

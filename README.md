@@ -2,7 +2,7 @@
 
 A working **pre-booking shared-freight payment prototype**. Independent buyers deposit separately, set spending caps and approve a particular quote version. A changed allocation, payee, reference or membership clears previous approvals. The forwarder can be paid only after every current buyer approves their funded, within-cap share.
 
-Built December 17, 2026. Local EVM implementation and nine test groups complete. Deployed and tested on public Arbitrum Sepolia with official test USDG: 23 recorded transactions including one expected rejection. Published app and executable guided demo use a genuine in-browser EVM with no server or wallet required. Wallet signing flows pass controlled EIP-1193 integration tests; external wallet-extension UX remains unverified. No hackathon submission has been made.
+Built December 17, 2026. Local EVM implementation and ten test groups complete. Deployed and tested on public Arbitrum Sepolia with official test USDG: 23 recorded transactions including one expected rejection. Published app and executable guided demo use a genuine in-browser EVM with no server or wallet required. Wallet signing flows pass controlled EIP-1193 integration tests; external wallet-extension UX remains unverified. No hackathon submission has been made.
 
 [Live app](https://hampaci.github.io/landed-split/) · [Executable guided demo](https://hampaci.github.io/landed-split/demo.html) · [Public source](https://github.com/hampaci/landed-split) · [Pre-existing work disclosure](PREEXISTING-WORK.md)
 
@@ -27,7 +27,7 @@ Open <http://127.0.0.1:4317/>. The server runs an actual in-memory Ganache EVM a
 
 Initial quote: 60 / 40 / 20. Deposits and caps: 80 / 50 / 23. All buyers approve version 1. Organizer revises to 72 / 48 / 24. Old approvals clear and Carla's 24 is blocked by her cap of 23, even though other buyers have surplus deposits. Carla explicitly adds 1 and raises her cap; all buyers approve version 2. The contract pays 144 and credits refunds of 8 / 2 / 0.
 
-**154 deposited = 144 paid + 10 refunded**, with zero remaining liability after claims. This result was measured separately on the local EVM and public Arbitrum Sepolia. The nine passing test groups cover the main scenario, changed membership/payee, removed-buyer refund, expiry equality, cancellation, duplicate/stale actions, cap reduction/revocation, six/eighteen decimal tokens, conservation across multiple shipments and the interface driving the real local backend.
+**154 deposited = 144 paid + 10 refunded**, with zero remaining liability after claims. This result was measured separately on the local EVM and public Arbitrum Sepolia. The ten passing test groups cover the main scenario, changed membership/payee, removed-buyer refund, expiry equality, cancellation, duplicate/stale actions, cap reduction/revocation, six/eighteen decimal tokens, conservation across multiple shipments and the interface driving the real local backend.
 
 Evidence: [contract run](evidence/local-settlement.json), [interface run](evidence/ui-settlement.json). These files contain local hashes, which are not public explorer links. Most local rejected controls use EVM simulations and do not incur transaction fees. The public test run also includes one deliberately mined over-cap rejection, with its faucet-gas fee recorded.
 
@@ -81,3 +81,5 @@ The [online São Paulo Buildathon](https://www.hackquest.io/hackathons/Arbitrum-
 Budget authorized for this prototype: **$0 upfront**. Real funds spent, committed or exposed: **$0**. Measured earnings: **$0**. Estimated net earnings in the next 30 days: **$0**, as the event is later; later award income has no defensible estimate and carries a $0 planning allowance. Gross advertised prizes are not projected earnings. Main present downside is unpaid time and non-selection. No reward address is needed now. Publication does not register or submit an event entry, accept new event/grant terms, or contact organizers. See the dated baseline disclosure before future participation.
 
 December 17 same-day update: [public history-recovery evidence](evidence/history-recovery.json) reconstructs both quote versions and 15 successful contract transactions without wallet signatures or gas. The original `BASELINE-SHA256.json` corresponds to the frozen `prebuild-2026-12-17` tag; subsequent December commits, including history recovery, also remain pre-existing work for the February event.
+
+[Wallet-extension QA status and pending live test](WALLET-EXTENSION-QA.md): a failed/rejected connection now preserves the previous read-only session, with duplicate-request blocking. The new UI regression test passes against a controlled EVM; actual extension signing remains pending a usable external browser/test wallet.

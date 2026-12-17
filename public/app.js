@@ -29,7 +29,24 @@ async function readLive(){const sh=await live.contract.shipment(live.id);const h
 async function actionLive(x){if(live.readOnly)throw Error('Read-only view. Connect a testnet wallet to transact.');await live.execute(x);}
 function shipmentId(){const n=Number($('#shipmentId').value);if(!Number.isSafeInteger(n)||n<1)throw Error('Enter a positive shipment number');return n;}
 function populateMembers(){if(state?.rows)$('#members').value=state.rows.filter(r=>r.active).map(r=>r.address+', '+fmt(r.share)).join('\n');}
-$('#connect').addEventListener('click',async()=>{try{if(pending)return;if(!window.ethereum)throw Error('Open with a wallet extension supporting Arbitrum Sepolia');const {walletClient}=await import('./wallet-client.js');const abi=(await(await fetch('contract.json')).json()).abi;live=await walletClient(window.ethereum,$('#deployment').value,shipmentId(),abi);$('#payee').value='';await read();populateMembers();$('#modeNote').textContent='Connected '+live.address+'. Each wallet approves only its own share. Arbitrum Sepolia test tokens only.';message('Wallet connected. Select an existing shipment or create a new one.');}catch(e){live=null;message(e.shortMessage||e.message,true);render()}});
+$('#connect').addEventListener('click',async()=>{
+ if(pending)return;
+ const previous={live,state,payee:$('#payee').value,note:$('#modeNote').textContent};
+ pending=true;render();
+ try{
+  if(!window.ethereum)throw Error('Open with a wallet extension supporting Arbitrum Sepolia');
+  message('Waiting for wallet connection approval…');
+  const {walletClient}=await import('./wallet-client.js');const abi=(await(await fetch('contract.json')).json()).abi;
+  live=await walletClient(window.ethereum,$('#deployment').value,shipmentId(),abi);
+  $('#payee').value='';await read();populateMembers();
+  $('#modeNote').textContent='Connected '+live.address+'. Each wallet approves only its own share. Arbitrum Sepolia test tokens only.';
+  message('Wallet connected. Select an existing shipment or create a new one.');
+ }catch(e){
+  live=previous.live;state=previous.state;$('#payee').value=previous.payee;$('#modeNote').textContent=previous.note;
+  const rejected=e.code===4001||e.code==='ACTION_REJECTED'||e.info?.error?.code===4001;
+  message(rejected?'Wallet connection cancelled. Your previous view is unchanged.':e.shortMessage||e.message,true);
+ }finally{pending=false;render()}
+});
 $('#create').addEventListener('click',async()=>{if(pending||!live||live.readOnly)return;pending=true;render();try{message('Confirm shipment creation in your testnet wallet…');await live.execute({type:'create',label:$('#newRef').value,payee:$('#newPayee').value,members:$('#newMembers').value,hours:$('#newHours').value});$('#shipmentId').value=String(live.id);$('#payee').value='';await read();populateMembers();message('Shipment '+live.id+' created on Arbitrum Sepolia. Share this contract address and shipment number with your buyers.');}catch(e){message(e.shortMessage||e.message,true)}finally{pending=false;render()}});
 $('#importReceipt').addEventListener('change',async()=>{try{if(!state||!live)throw Error('Load the testnet shipment first');const file=$('#importReceipt').files[0];if(!file||file.size>1000000)throw Error('Choose a receipt JSON under 1 MB');const receipt=JSON.parse(await file.text()),d=receipt.termsDocument;if(receipt.contract?.toLowerCase()!==state.contract.toLowerCase()||!d?.text||live.ethers.keccak256(live.ethers.toUtf8Bytes(d.text))!==state.termsHash)throw Error('Receipt does not match this shipment’s current terms hash');live.termsDocument=d;await read();message('Quote text imported and verified against the current on-chain hash.');}catch(e){message(e.message,true)}});
 async function start(){try{const browserOnly=new URLSearchParams(location.search).get('demo')==='browser'||!['127.0.0.1','localhost'].includes(location.hostname);if(browserOnly){message('Starting your disposable browser EVM…');const {createDemo}=await import('./browser-evm.js');browserDemo=await createDemo();$('#modeNote').textContent='Real EVM transactions inside your browser. Generated demo roles; no wallet, server or payment needed. Refresh resets this chain.';}await read();message('Local EVM ready. Select a buyer to fund and approve the first quote.');}catch(e){message(e.message,true)}}start();
