@@ -1,0 +1,27 @@
+{
+  "isJobCompleted": true,
+  "verificationId": "06ba2f61-2df4-47aa-9d32-bdd26a2687c3",
+  "jobStartTime": "2026-12-17T15:22:26Z",
+  "jobFinishTime": "2026-12-17T15:22:26Z",
+  "compilationTime": "230",
+  "externalVerifications": {
+    "etherscan": {
+      "error": "Daily limit of 500 source code submissions reached"
+    },
+    "blockscout": {
+      "verificationId": "dc1e49bf5bfec1062591094c925828bc4ba7fd476b23fe32",
+      "statusUrl": "https://arbitrum-sepolia.blockscout.com/api?module=contract&action=checkverifystatus&chainid=421614&guid=dc1e49bf5bfec1062591094c925828bc4ba7fd476b23fe32",
+      "explorerUrl": "https://arbitrum-sepolia.blockscout.com//address/0xDc1E49Bf5BFeC1062591094c925828Bc4BA7Fd47",
+      "contractApiUrl": "https://arbitrum-sepolia.blockscout.com/api?module=contract&action=getabi&chainid=421614&address=0xDc1E49Bf5BFeC1062591094c925828Bc4BA7Fd47"
+    }
+  },
+  "contract": {
+    "match": "exact_match",
+    "creationMatch": "exact_match",
+    "runtimeMatch": "exact_match",
+    "chainId": "421614",
+    "address": "0xDc1E49Bf5BFeC1062591094c925828Bc4BA7Fd47",
+    "verifiedAt": "2026-12-17T15:22:26Z",
+    "matchId": "62344019"
+  }
+}

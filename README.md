@@ -54,6 +54,12 @@ To inspect without a wallet, expand **Use an Arbitrum Sepolia deployment** and c
 
 `testnet.mjs deploy` and `testnet-demo.mjs` are one-time setup/run tools already used for this deployment. They deliberately refuse a blind rerun when their journal exists. Inspect existing state rather than deleting the safety record and replaying it.
 
+## Verified deployed source
+
+[Sourcify reports an exact match](https://repo.sourcify.dev/421614/0xDc1E49Bf5BFeC1062591094c925828Bc4BA7Fd47) for both creation and runtime bytecode. [Verification result](evidence/source-verification.json). This confirms source/bytecode correspondence, not an independent audit or production readiness. Arbiscan verification propagation hit Sourcify's shared daily submission quota; no Arbiscan verified badge is claimed.
+
+The [archived deployment compiler input](evidence/deployment-standard-input.json) preserves exact original source bytes and settings, including line endings that Git may normalize in ordinary source files. After `npm ci`, run `node verify-source.mjs` to compile that archive and compare the complete creation bytecode plus constructor arguments to the original public deployment transaction. This is read-only and requires no keys or gas. `node verify-source.mjs submit` explicitly submits the public source to Sourcify; verification is already complete, so a new submission is unnecessary.
+
 ## Contract and product limits
 
 - One immutable ERC-20 per contract; one to eight buyers per shipment, positive integer-unit shares, deadline within 30 days. Quotes supply their own allocation; the app does not calculate freight pricing or validate carrier invoices.
