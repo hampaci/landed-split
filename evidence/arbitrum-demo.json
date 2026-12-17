@@ -1,0 +1,296 @@
+{
+  "network": "Arbitrum Sepolia",
+  "chainId": 421614,
+  "contract": "0xDc1E49Bf5BFeC1062591094c925828Bc4BA7Fd47",
+  "token": "0xFFC95faa3d63Cde504a05B567C600B78C0b41892",
+  "startedAt": "2026-12-17T15:07:40.709Z",
+  "complete": true,
+  "notice": "Synthetic test assets only; expected rejected transaction spends faucet gas",
+  "transactions": [
+    {
+      "action": "Distribute free test gas to buyer 1",
+      "hash": "0xdc1c4b9d1ab69cba2b9044ffa5dbe4ac74b12792494ba139efb0eb654bbb1167",
+      "block": 338471927,
+      "status": 1,
+      "gasUsed": "21000",
+      "feeWei": "421176000000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0xdc1c4b9d1ab69cba2b9044ffa5dbe4ac74b12792494ba139efb0eb654bbb1167"
+    },
+    {
+      "action": "Distribute free test gas to buyer 2",
+      "hash": "0x0d4a8a46a2dc57b73c5ec6facc38869fe8f15fb3deff3821eb61cf5c75b0b163",
+      "block": 338471938,
+      "status": 1,
+      "gasUsed": "21000",
+      "feeWei": "420294000000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0x0d4a8a46a2dc57b73c5ec6facc38869fe8f15fb3deff3821eb61cf5c75b0b163"
+    },
+    {
+      "action": "Distribute free test gas to buyer 3",
+      "hash": "0x9bf6d65e89df50d198d945f3ea5fd27a06b3ff7e78f949fa0668575e75d89e98",
+      "block": 338471946,
+      "status": 1,
+      "gasUsed": "21000",
+      "feeWei": "420630000000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0x9bf6d65e89df50d198d945f3ea5fd27a06b3ff7e78f949fa0668575e75d89e98"
+    },
+    {
+      "action": "Approve exact test deposit, buyer 1",
+      "hash": "0xa69767892ae98e8ad0577170e75ec41bc8aa097ed2fb27e606cc97d90e4b9e82",
+      "block": 338471956,
+      "status": 1,
+      "gasUsed": "57976",
+      "feeWei": "1159520000000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0xa69767892ae98e8ad0577170e75ec41bc8aa097ed2fb27e606cc97d90e4b9e82"
+    },
+    {
+      "action": "Initial deposit/cap, buyer 1",
+      "hash": "0x7376f5f7bfe87fb08ad8ca118bb621dbc3704f0aa78df7b292e353f278fd5830",
+      "block": 338471966,
+      "status": 1,
+      "gasUsed": "150973",
+      "feeWei": "3058411034000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0x7376f5f7bfe87fb08ad8ca118bb621dbc3704f0aa78df7b292e353f278fd5830"
+    },
+    {
+      "action": "Approve quote v1, buyer 1",
+      "hash": "0x57953f5a757d590760edc10906534df5a559fc27cda9ef3938a1267824b17e9c",
+      "block": 338471974,
+      "status": 1,
+      "gasUsed": "39962",
+      "feeWei": "808910804000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0x57953f5a757d590760edc10906534df5a559fc27cda9ef3938a1267824b17e9c"
+    },
+    {
+      "action": "Approve exact test deposit, buyer 2",
+      "hash": "0xbe19245acc7bea044699693b326f2a107cd2360e63e6133c56ae6625840c0b68",
+      "block": 338471983,
+      "status": 1,
+      "gasUsed": "57988",
+      "feeWei": "1159760000000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0xbe19245acc7bea044699693b326f2a107cd2360e63e6133c56ae6625840c0b68"
+    },
+    {
+      "action": "Initial deposit/cap, buyer 2",
+      "hash": "0xee02d2c64b3453db4491a910e608cde7274a6e54f5ab6ee6646161ac55e1e795",
+      "block": 338471994,
+      "status": 1,
+      "gasUsed": "116797",
+      "feeWei": "2335940000000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0xee02d2c64b3453db4491a910e608cde7274a6e54f5ab6ee6646161ac55e1e795"
+    },
+    {
+      "action": "Approve quote v1, buyer 2",
+      "hash": "0x3aa3e65118d79b45f779b969dea8df422159bc04dfa2b6854277e9d0ab846295",
+      "block": 338472004,
+      "status": 1,
+      "gasUsed": "39962",
+      "feeWei": "799799468000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0x3aa3e65118d79b45f779b969dea8df422159bc04dfa2b6854277e9d0ab846295"
+    },
+    {
+      "action": "Approve exact test deposit, buyer 3",
+      "hash": "0x78c7f78c34329f06dcd9eed8936b483d9b8b423e06080164ab281b2efc5acbe0",
+      "block": 338472013,
+      "status": 1,
+      "gasUsed": "57976",
+      "feeWei": "1159520000000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0x78c7f78c34329f06dcd9eed8936b483d9b8b423e06080164ab281b2efc5acbe0"
+    },
+    {
+      "action": "Initial deposit/cap, buyer 3",
+      "hash": "0xfec7343b869c78bd9cbff0ab0d0aec3ceb49b2b6a7cee9ab6d38e37755d2aad0",
+      "block": 338472023,
+      "status": 1,
+      "gasUsed": "121597",
+      "feeWei": "2444829282000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0xfec7343b869c78bd9cbff0ab0d0aec3ceb49b2b6a7cee9ab6d38e37755d2aad0"
+    },
+    {
+      "action": "Approve quote v1, buyer 3",
+      "hash": "0xe590e9405aa8e25bf51a5ade898df1f55a8eb635e3d774a7f4049fe3b3dbf1f1",
+      "block": 338472032,
+      "status": 1,
+      "gasUsed": "39962",
+      "feeWei": "800119164000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0xe590e9405aa8e25bf51a5ade898df1f55a8eb635e3d774a7f4049fe3b3dbf1f1"
+    },
+    {
+      "action": "Revise to 72 / 48 / 24",
+      "hash": "0x20d27cc4b70c42c40e331904976cdd11f18a7d6743f29aeef42e95bfabdf4bb6",
+      "block": 338472040,
+      "status": 1,
+      "gasUsed": "101917",
+      "feeWei": "2038340000000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0x20d27cc4b70c42c40e331904976cdd11f18a7d6743f29aeef42e95bfabdf4bb6"
+    },
+    {
+      "action": "Expected rejection: Carla approves above personal cap",
+      "hash": "0x09da6b4ad132eb57eb154ae7b9c10f65163e43be4011413b52d22277a6fd5db9",
+      "block": 338472051,
+      "status": 0,
+      "gasUsed": "32960",
+      "feeWei": "660979840000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0x09da6b4ad132eb57eb154ae7b9c10f65163e43be4011413b52d22277a6fd5db9"
+    },
+    {
+      "action": "Carla explicitly adds 1 and raises cap to 24",
+      "hash": "0x5c0c3dd5309d7f466dfdac19b9d08a31b56ba7d7007a6f8513cecd4b4d099525",
+      "block": 338472061,
+      "status": 1,
+      "gasUsed": "82573",
+      "feeWei": "1652781168000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0x5c0c3dd5309d7f466dfdac19b9d08a31b56ba7d7007a6f8513cecd4b4d099525"
+    },
+    {
+      "action": "Approve quote v2, buyer 1",
+      "hash": "0xe618ba67d1be446a3823c93c38afffc1e0b5646f3147ec16e5c728de61af872d",
+      "block": 338472070,
+      "status": 1,
+      "gasUsed": "39962",
+      "feeWei": "799240000000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0xe618ba67d1be446a3823c93c38afffc1e0b5646f3147ec16e5c728de61af872d"
+    },
+    {
+      "action": "Approve quote v2, buyer 2",
+      "hash": "0x9437fa886d0836bb609aeb9d121e62b8353d0dbf15829c1a8a727eb79cfe5f34",
+      "block": 338472080,
+      "status": 1,
+      "gasUsed": "39962",
+      "feeWei": "819380848000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0x9437fa886d0836bb609aeb9d121e62b8353d0dbf15829c1a8a727eb79cfe5f34"
+    },
+    {
+      "action": "Approve quote v2, buyer 3",
+      "hash": "0x19ef002d42708b332b0e701ad205248af467625b8326b00ea443e11bc6534ab6",
+      "block": 338472089,
+      "status": 1,
+      "gasUsed": "39962",
+      "feeWei": "808031640000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0x19ef002d42708b332b0e701ad205248af467625b8326b00ea443e11bc6534ab6"
+    },
+    {
+      "action": "Settle exact approved total",
+      "hash": "0xd0866e709b5f2721b2fbaab9890ea5bdeaf0ebd7f956b469c0f45d6f913c7715",
+      "block": 338472098,
+      "status": 1,
+      "gasUsed": "167896",
+      "feeWei": "3359934752000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0xd0866e709b5f2721b2fbaab9890ea5bdeaf0ebd7f956b469c0f45d6f913c7715"
+    },
+    {
+      "action": "Claim original buyer refund 1",
+      "hash": "0xc23bda2945e117ee2f20b308c4a36c5b87e99f80e723fc73dd475e7d89b52cde",
+      "block": 338472110,
+      "status": 1,
+      "gasUsed": "60252",
+      "feeWei": "1206365544000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0xc23bda2945e117ee2f20b308c4a36c5b87e99f80e723fc73dd475e7d89b52cde"
+    },
+    {
+      "action": "Claim original buyer refund 2",
+      "hash": "0xc075deea70b587cade048db33ce0e3678dc299b3ee83447fcd8a0241982f857d",
+      "block": 338472120,
+      "status": 1,
+      "gasUsed": "54282",
+      "feeWei": "1085965692000",
+      "explorer": "https://sepolia.arbiscan.io/tx/0xc075deea70b587cade048db33ce0e3678dc299b3ee83447fcd8a0241982f857d"
+    }
+  ],
+  "checks": [
+    "All approvals cleared; stale settlement and missing-consent settlement rejected by simulation",
+    "Mined over-cap rejection preserved zero approval",
+    "154 = 144 + 8 + 2; zero final escrow liability",
+    "Duplicate claim and duplicate settlement rejected by simulation"
+  ],
+  "before": {
+    "wallets": [
+      {
+        "address": "0xd2457152E86C54B27c9052374BbDc1378332C7Df",
+        "gasWei": "1469282483008000",
+        "testUSDG": "0"
+      },
+      {
+        "address": "0x76C4FE1D16B474AF6Da7d9cE241Cabb967258adF",
+        "gasWei": "0",
+        "testUSDG": "100000000"
+      },
+      {
+        "address": "0xf326b6bd74563a7F891DD5E11F7d9845669c5d2f",
+        "gasWei": "0",
+        "testUSDG": "100000000"
+      },
+      {
+        "address": "0x1190a6f448804a11fE5c916A6669127BDfB36d95",
+        "gasWei": "0",
+        "testUSDG": "100000000"
+      },
+      {
+        "address": "0xB61971BE5348b4018ABE5789B1D933bD78D0A78E",
+        "gasWei": "0",
+        "testUSDG": "0"
+      }
+    ],
+    "escrowTokens": "0",
+    "liability": "0"
+  },
+  "termsDocument": {
+    "encoding": "utf8",
+    "text": "{\"reference\":\"Q-102 synthetic revised freight quote\",\"shares\":[\"72\",\"48\",\"24\"],\"payee\":\"0xB61971BE5348b4018ABE5789B1D933bD78D0A78E\"}"
+  },
+  "after": {
+    "wallets": [
+      {
+        "address": "0xd2457152E86C54B27c9052374BbDc1378332C7Df",
+        "gasWei": "862622108256000",
+        "testUSDG": "0"
+      },
+      {
+        "address": "0x76C4FE1D16B474AF6Da7d9cE241Cabb967258adF",
+        "gasWei": "192967552618000",
+        "testUSDG": "28000000"
+      },
+      {
+        "address": "0xf326b6bd74563a7F891DD5E11F7d9845669c5d2f",
+        "gasWei": "193799153992000",
+        "testUSDG": "52000000"
+      },
+      {
+        "address": "0x1190a6f448804a11fE5c916A6669127BDfB36d95",
+        "gasWei": "192473738906000",
+        "testUSDG": "76000000"
+      },
+      {
+        "address": "0xB61971BE5348b4018ABE5789B1D933bD78D0A78E",
+        "gasWei": "0",
+        "testUSDG": "144000000"
+      }
+    ],
+    "escrowTokens": "0",
+    "liability": "0"
+  },
+  "deposited": "154",
+  "paid": "144",
+  "refunds": [
+    "8",
+    "2",
+    "0"
+  ],
+  "unit": "Official Paxos Arbitrum Sepolia test USDG",
+  "recordedDemoFeesWei": "27419929236000",
+  "failedTransactionFeesWei": "660979840000",
+  "deploymentTransactions": [
+    {
+      "hash": "0xc055676eab93626bee315b354a5e0c97ba4adca42e776e478f58d2bc475b5f41",
+      "gasUsed": "1642949",
+      "feeWei": "32858980000000"
+    },
+    {
+      "hash": "0xe641f36cc2fc4a57c983d3ddf4ec408d1a0c84c53fcfed5e65132d65bf28f8cb",
+      "gasUsed": "390118",
+      "feeWei": "7858536992000"
+    }
+  ],
+  "totalRecordedFeesWei": "68137446228000",
+  "finishedAt": "2026-12-17T15:08:41.407Z"
+}

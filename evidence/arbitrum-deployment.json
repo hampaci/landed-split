@@ -1,0 +1,14 @@
+{
+  "chainId": 421614,
+  "contract": "0xDc1E49Bf5BFeC1062591094c925828Bc4BA7Fd47",
+  "transaction": "0xc055676eab93626bee315b354a5e0c97ba4adca42e776e478f58d2bc475b5f41",
+  "gasUsed": "1642949",
+  "token": "0xFFC95faa3d63Cde504a05B567C600B78C0b41892",
+  "notice": "Arbitrum Sepolia only, test tokens",
+  "setupPending": false,
+  "setupTransaction": "0xe641f36cc2fc4a57c983d3ddf4ec408d1a0c84c53fcfed5e65132d65bf28f8cb",
+  "termsDocument": {
+    "encoding": "utf8",
+    "text": "Synthetic freight quote Q-101"
+  }
+}

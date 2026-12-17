@@ -1,0 +1,16 @@
+{
+  "network": "Local Ganache EVM only; not Arbitrum Sepolia",
+  "scenario": "120 -> 144; buyer C blocked until cap/funding increased; all buyers reapprove",
+  "deposited": "154",
+  "paid": "144",
+  "refunds": [
+    "8",
+    "2",
+    "0"
+  ],
+  "unit": "local TEST token",
+  "transaction": "0x401deaacc82bfc535aa832fb698a2d850e2e8eb2723158aa0f2f4205e3099163",
+  "settlementGas": "137007",
+  "compiler": "solc 0.8.30",
+  "testedAt": "2026-12-17T15:16:31.024Z"
+}

@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-12-17T15:09:50.468Z",
+  "chainId": 421614,
+  "contract": "0xDc1E49Bf5BFeC1062591094c925828Bc4BA7Fd47",
+  "receipts": 23,
+  "minedExpectedRejections": 1,
+  "paidTestUSDG": "144",
+  "refunds": [
+    "8",
+    "2",
+    "0"
+  ],
+  "remainingEscrowTokens": "0",
+  "remainingLiability": "0",
+  "termsHashVerified": true,
+  "totalRecordedFaucetFeesWei": "68137446228000",
+  "failedFaucetFeesWei": "660979840000"
+}

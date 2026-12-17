@@ -1,0 +1,188 @@
+{
+  "notice": "Local Ganache EVM only, not public Arbitrum",
+  "testedAt": "2026-12-17T15:16:31.461Z",
+  "checks": [
+    "funded all buyers",
+    "invalidated old approvals",
+    "blocked over-cap quote",
+    "rejected excess precision",
+    "settled 144",
+    "claimed refunds 8 and 2"
+  ],
+  "state": {
+    "mode": "local",
+    "chainId": 1337,
+    "id": 1,
+    "contract": "0xc5580AC4BF4aeC7cDDF7D0252E75E8D4fb3B84D8",
+    "token": "0x55d9cA36658F1443e2D3A2CffbA7a6C768bc1e4e",
+    "tokenLabel": "Local TEST · not official USDG",
+    "decimals": 6,
+    "organizer": "0xC164a6468aCa1008d6DF551d84b250FF7C8b7fE3",
+    "payee": "0x8fc3108F3FD578EF2661aC5184615A318acB858F",
+    "version": 2,
+    "deadline": 1797606996,
+    "status": 2,
+    "termsHash": "0xc598c6462914dfb75034baa44bcd419b307e05a175e06a4cd4297101c9a47a12",
+    "total": "144000000",
+    "liability": "0",
+    "label": "Q-102 · Revised freight quote",
+    "previous": [
+      "60000000",
+      "40000000",
+      "20000000"
+    ],
+    "termsDocument": {
+      "encoding": "utf8",
+      "text": "{\"reference\":\"Q-102 · Revised freight quote\",\"shares\":[\"72\",\"48\",\"24\"],\"payee\":\"0x8fc3108F3FD578EF2661aC5184615A318acB858F\"}"
+    },
+    "rows": [
+      {
+        "name": "Ana · Textiles",
+        "address": "0xDC4A5c472736d33D6aE5028d43B2EaFF65dBe061",
+        "active": true,
+        "share": "72000000",
+        "cap": "80000000",
+        "deposited": "0",
+        "approved": 2,
+        "refund": "0",
+        "balance": "928000000"
+      },
+      {
+        "name": "Bruno · Ceramics",
+        "address": "0xa05d210044c4eb5D71bf8863666E5f44cB7Fc9b8",
+        "active": true,
+        "share": "48000000",
+        "cap": "50000000",
+        "deposited": "0",
+        "approved": 2,
+        "refund": "0",
+        "balance": "952000000"
+      },
+      {
+        "name": "Carla · Stationery",
+        "address": "0xf0F73cDAF8BA81Bc3d176a455DaA842dCf5ABf83",
+        "active": true,
+        "share": "24000000",
+        "cap": "24000000",
+        "deposited": "0",
+        "approved": 2,
+        "refund": "0",
+        "balance": "976000000"
+      }
+    ],
+    "history": [
+      {
+        "action": "claim",
+        "actor": 2,
+        "hash": "0x7d8eee2b1ded7ee7981456ce84abfb45f76a1c4b817e3acd050e83236eb4f605",
+        "gas": "43251",
+        "time": "2026-12-17T15:16:31.301Z",
+        "block": 25
+      },
+      {
+        "action": "claim",
+        "actor": 1,
+        "hash": "0x369c811e45380e1fea209df54f0315302342af7f881625885b9ee30bfd1eaf42",
+        "gas": "46463",
+        "time": "2026-12-17T15:16:31.115Z",
+        "block": 24
+      },
+      {
+        "action": "settle",
+        "actor": 3,
+        "hash": "0x1644bf291c179585b23009ecd6b000d59bfc6273bab1ce2836f83d2281dd0f00",
+        "gas": "137007",
+        "time": "2026-12-17T15:16:30.813Z",
+        "block": 23
+      },
+      {
+        "action": "approve",
+        "actor": 3,
+        "hash": "0xff457a358ff199120d7769ed794755085dbd3ac0bc432fd9b881b8301e443445",
+        "gas": "39962",
+        "time": "2026-12-17T15:16:30.275Z",
+        "block": 22
+      },
+      {
+        "action": "approve",
+        "actor": 2,
+        "hash": "0xa5effcae7fb262695a2bf05b4b7c31abee78750fa4cf406040a4a6c767b56fee",
+        "gas": "39962",
+        "time": "2026-12-17T15:16:30.103Z",
+        "block": 21
+      },
+      {
+        "action": "approve",
+        "actor": 1,
+        "hash": "0xcd9e54f47961a3fece341749bae15d873c0b6f9721b23a95cdc15c0be8f6891b",
+        "gas": "39962",
+        "time": "2026-12-17T15:16:29.945Z",
+        "block": 20
+      },
+      {
+        "action": "fund",
+        "actor": 3,
+        "hash": "0x2ae6e287dbd92aaa72dcad2c13fe9e2bb4c71b5a7c598db950913016fcf79d2e",
+        "gas": "72080",
+        "time": "2026-12-17T15:16:29.804Z",
+        "block": 19
+      },
+      {
+        "action": "revise",
+        "actor": 0,
+        "hash": "0xea4140288e5fcd363e1e0334b79db105fed9ef7f4593ccf3939f4051f70eaf9f",
+        "gas": "101905",
+        "time": "2026-12-17T15:16:29.428Z",
+        "block": 18
+      },
+      {
+        "action": "approve",
+        "actor": 3,
+        "hash": "0x8970a8db49de10bb115a31a5631028fd6d9523bb688a6bca12b53accaa6ba3f4",
+        "gas": "39962",
+        "time": "2026-12-17T15:16:28.687Z",
+        "block": 17
+      },
+      {
+        "action": "fund",
+        "actor": 3,
+        "hash": "0x895dc302a0c8a3765e349decd7b6b934e6874c888bfcfcebc66ed654218c76bc",
+        "gas": "106304",
+        "time": "2026-12-17T15:16:28.531Z",
+        "block": 16
+      },
+      {
+        "action": "approve",
+        "actor": 2,
+        "hash": "0xe0e17132db127efcf33bf8cbc3944d82e6a23673af9ceeed6a704f5cc804957b",
+        "gas": "39962",
+        "time": "2026-12-17T15:16:28.202Z",
+        "block": 15
+      },
+      {
+        "action": "fund",
+        "actor": 2,
+        "hash": "0x256cbc16b89f9801fe74c53f887650da889ed4b540570ed79c4bf4fe895b0f2e",
+        "gas": "106304",
+        "time": "2026-12-17T15:16:28.046Z",
+        "block": 14
+      },
+      {
+        "action": "approve",
+        "actor": 1,
+        "hash": "0x54487d4cf29af8d83d43177f327b742562876e21f6ec9af9fe4a73360f9f318e",
+        "gas": "39962",
+        "time": "2026-12-17T15:16:27.718Z",
+        "block": 13
+      },
+      {
+        "action": "fund",
+        "actor": 1,
+        "hash": "0xe5b255aaae257fe6fac121c78d57796d6f63b97bb4c0836f96ee4009e4aead5b",
+        "gas": "140480",
+        "time": "2026-12-17T15:16:27.563Z",
+        "block": 12
+      }
+    ]
+  }
+}

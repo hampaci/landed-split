@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-12-17T15:09:01.135Z",
+  "notice": "Test assets only; raw integer token units",
+  "network": "Arbitrum Sepolia",
+  "chainId": 421614,
+  "rpc": "https://sepolia-rollup.arbitrum.io/rpc",
+  "officialTestUSDG": "0xFFC95faa3d63Cde504a05B567C600B78C0b41892",
+  "roles": [
+    "organizer",
+    "Ana",
+    "Bruno",
+    "Carla",
+    "forwarder"
+  ],
+  "balances": [
+    {
+      "address": "0xd2457152E86C54B27c9052374BbDc1378332C7Df",
+      "gasWei": "862622108256000",
+      "testUSDG": "0"
+    },
+    {
+      "address": "0x76C4FE1D16B474AF6Da7d9cE241Cabb967258adF",
+      "gasWei": "192967552618000",
+      "testUSDG": "28000000"
+    },
+    {
+      "address": "0xf326b6bd74563a7F891DD5E11F7d9845669c5d2f",
+      "gasWei": "193799153992000",
+      "testUSDG": "52000000"
+    },
+    {
+      "address": "0x1190a6f448804a11fE5c916A6669127BDfB36d95",
+      "gasWei": "192473738906000",
+      "testUSDG": "76000000"
+    },
+    {
+      "address": "0xB61971BE5348b4018ABE5789B1D933bD78D0A78E",
+      "gasWei": "0",
+      "testUSDG": "144000000"
+    }
+  ]
+}
