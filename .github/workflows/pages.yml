@@ -2,6 +2,14 @@ name: Test and publish preparation release
 on:
   push:
     branches: [main]
+    paths:
+      - 'public/**'
+      - 'contracts/**'
+      - 'test/**'
+      - 'package*.json'
+      - 'build.mjs'
+      - 'server.mjs'
+      - '.github/workflows/pages.yml'
   workflow_dispatch:
 permissions:
   contents: read
